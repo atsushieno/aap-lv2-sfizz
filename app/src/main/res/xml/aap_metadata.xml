@@ -1,8 +1,8 @@
 <plugins xmlns="urn:org.androidaudioplugin.core">
   <plugin backend="LV2" name="sfizz" category="Instrument" developer="SFZTools" unique-id="lv2:http://sfztools.github.io/sfizz" library="libandroidaudioplugin-lv2.so" entrypoint="GetAndroidAudioPluginFactoryLV2Bridge" gui:ui-view-factory="org.androidaudioplugin.samples.aap_sfizz.SfzResourceViewFactory" xmlns:gui="urn://androidaudioplugin.org/extensions/gui" >
-    <extensions bom="0.12.3" />
+    <extensions bom="0.13.0" />
   </plugin>
   <plugin backend="LV2" name="sfizz-multi" category="Instrument" developer="SFZTools" unique-id="lv2:http://sfztools.github.io/sfizz-multi" library="libandroidaudioplugin-lv2.so" entrypoint="GetAndroidAudioPluginFactoryLV2Bridge" gui:ui-view-factory="org.androidaudioplugin.samples.aap_sfizz.SfzResourceViewFactory" xmlns:gui="urn://androidaudioplugin.org/extensions/gui" >
-    <extensions bom="0.12.3" />
+    <extensions bom="0.13.0" />
   </plugin>
 </plugins>
